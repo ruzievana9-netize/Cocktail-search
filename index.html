@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <br>
+
+  <div class="container">
+    <!-- Search input -->
+    <div class="input-group flex-nowrap mb-3">
+      <input type="text" id="searchInput" class="form-control" placeholder="Ichimlik nomi..."
+        aria-label="Search" aria-describedby="addon-wrapping">
+      <button class="btn btn-dark" id="searchBtn">Qidirish</button>
+    </div>
+
+    <!-- Tez qidirish tugmalari -->
+    <div class="mb-3 d-flex flex-wrap gap-2">
+      <button class="btn btn-outline-secondary btn-sm quick-search" data-term="margarita">Margarita</button>
+      <button class="btn btn-outline-secondary btn-sm quick-search" data-term="lemon">Lemon</button>
+      <button class="btn btn-outline-secondary btn-sm quick-search" data-term="vodka">Vodka</button>
+      <button class="btn btn-outline-secondary btn-sm quick-search" data-term="gin">Gin</button>
+      <button class="btn btn-outline-secondary btn-sm quick-search" data-term="Cocktail">Cocktail</button>
+    </div>
+
+    <!-- Natijalar -->
+    <div class="row"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
